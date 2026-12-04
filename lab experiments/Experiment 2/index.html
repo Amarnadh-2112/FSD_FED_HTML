@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Health Care Appointment</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Health Care Hospital</h1>
+        <p>We Care For Your Health</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Our Services</a>
+        <a href="#doctors">Our Doctors</a>
+        <a href="#booking">Book Now</a>
+    </nav>
+
+    <main>
+
+        <!-- Home -->
+        <section id="home">
+            <h2>Welcome to Health Care Hospital</h2>
+
+            <p>
+                Our hospital provides the best medical services
+                with experienced doctors and modern equipment.
+                Your health and safety are our first priority.
+            </p>
+        </section>
+
+        <!-- Services -->
+        <section id="services">
+
+            <h2>Medical Services</h2>
+
+            <article>
+                <h3>Eye Care</h3>
+                <p>Complete eye checkups and treatments.</p>
+            </article>
+
+            <article>
+                <h3>Orthopedics</h3>
+                <p>Treatment for bones and joint problems.</p>
+            </article>
+
+            <article>
+                <h3>General Checkup</h3>
+                <p>Regular health checkups and consultations.</p>
+            </article>
+
+        </section>
+
+        <!-- Doctors -->
+        <section id="doctors">
+
+            <h2>Available Doctors</h2>
+
+            <article>
+                <h3>Dr. Arun Kumar</h3>
+                <p>Eye Specialist</p>
+            </article>
+
+            <article>
+                <h3>Dr. Sneha</h3>
+                <p>Orthopedic Specialist</p>
+            </article>
+
+            <article>
+                <h3>Dr. Kiran</h3>
+                <p>General Physician</p>
+            </article>
+
+        </section>
+
+        <!-- Aside -->
+        <aside>
+            <h3>Important Notice</h3>
+            <p>
+                Patients can book appointments online.
+                Please arrive 10 minutes before your appointment.
+            </p>
+        </aside>
+
+        <!-- Appointment Form -->
+        <section id="booking">
+
+            <h2>Book Your Appointment</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Patient Name:</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your full name" required>
+
+                <label for="age">Patient Age:</label>
+                <input type="number" id="age" name="age"
+                    min="1" max="120" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter email" required>
+
+                <label for="phone">Mobile Number:</label>
+                <input type="tel" id="phone" name="phone"
+                    pattern="[0-9]{10}"
+                    placeholder="Enter 10 digit number" required>
+
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Choose Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="department">Department:</label>
+                <select id="department" name="department" required>
+                    <option value="">Choose Department</option>
+                    <option>Eye Care</option>
+                    <option>Orthopedics</option>
+                    <option>General Checkup</option>
+                </select>
+
+                <label for="doctor">Choose Doctor:</label>
+                <select id="doctor" name="doctor" required>
+                    <option value="">Select Doctor</option>
+                    <option>Dr. Arun Kumar</option>
+                    <option>Dr. Sneha</option>
+                    <option>Dr. Kiran</option>
+                </select>
+
+                <label for="date">Appointment Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Appointment Time:</label>
+                <input type="time" id="time" name="time" required>
+
+                <label for="problem">Health Problem:</label>
+                <textarea id="problem" name="problem"
+                    rows="4" placeholder="Describe your problem"></textarea>
+
+                <br><br>
+
+                <button type="submit">Book Now</button>
+                <button type="reset">Reset</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Health Care Hospital</p>
+        <p>Email: healthcare@gmail.com</p>
+    </footer>
+
+</body>
+</html>

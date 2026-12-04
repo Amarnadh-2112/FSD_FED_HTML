@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Activity Portal</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Activity Management Portal</h1>
+        <p>Welcome to Our University</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#activities">Activities</a>
+        <a href="#register">Register</a>
+    </nav>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Home -->
+        <section id="home">
+            <h2>Welcome Students</h2>
+            <p>This portal helps students to view upcoming events
+                and participate in university activities.</p>
+        </section>
+
+        <!-- Events -->
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <article>
+                <h3>Technical Symposium</h3>
+                <p>Date: 25 November 2026</p>
+                <p>Technical workshops and coding competitions.</p>
+            </article>
+
+            <article>
+                <h3>Cultural Fest</h3>
+                <p>Date: 28 November 2026</p>
+                <p>Dance, singing and cultural programs.</p>
+            </article>
+
+            <article>
+                <h3>Sports Meet</h3>
+                <p>Date: 2 December 2026</p>
+                <p>Cricket, football and other sports.</p>
+            </article>
+        </section>
+
+        <!-- Activities -->
+        <section id="activities">
+            <h2>University Activities</h2>
+
+            <ul>
+                <li>Coding Competitions</li>
+                <li>Sports Activities</li>
+                <li>Dance and Music</li>
+                <li>Workshops</li>
+            </ul>
+        </section>
+
+        <!-- Aside -->
+        <aside>
+            <h3>Announcement</h3>
+            <p>Register for upcoming university events.</p>
+        </aside>
+
+        <!-- Registration Form -->
+        <section id="register">
+
+            <h2>Student Registration Form</h2>
+
+            <form>
+
+                <label for="name">Student Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="roll">Roll Number:</label>
+                <input type="text" id="roll" name="roll">
+
+                <label for="branch">Select Branch:</label>
+                <select id="branch" name="branch">
+                    <option value="">Select</option>
+                    <option>CSE</option>
+                    <option>ECE</option>
+                    <option>EEE</option>
+                    <option>IT</option>
+                </select>
+
+                <p>Gender:</p>
+
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <p>Activities:</p>
+
+                <input type="checkbox" id="coding" name="activity" value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="sports" name="activity" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="music" name="activity" value="Music">
+                <label for="music">Music</label>
+
+                <br><br>
+
+                <label for="event">Select Event:</label>
+
+                <select id="event" name="event">
+                    <option>Technical Symposium</option>
+                    <option>Cultural Fest</option>
+                    <option>Sports Meet</option>
+                </select>
+
+                <label for="message">Why do you want to participate?</label>
+
+                <textarea id="message" name="message" rows="4"></textarea>
+
+                <br>
+
+                <button type="submit">Register</button>
+                <button type="reset">Clear</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Student Activity Management Portal</p>
+        <p>All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
