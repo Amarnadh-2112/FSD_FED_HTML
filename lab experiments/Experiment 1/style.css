@@ -1,113 +1,142 @@
 /* General Styling */
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
-    margin: 0;
+* {
+box-sizing: border-box;
 }
-
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: #f2f5fa;
+color: #333;
+line-height: 1.6;
+}
 /* Header */
 header {
-    background-color: navy;
-    color: white;
-    text-align: center;
-    padding: 20px;
+background-color: #173b70;
+color: white;
+text-align: center;
+padding: 30px;
 }
-
+header h1 {
+margin: 0;
+font-size: 32px;
+}
 /* Navigation */
 nav {
-    background-color: black;
-    padding: 15px;
-    text-align: center;
+background-color: #245493;
+padding: 15px;
+text-align: center;
 }
-
 nav a {
-    color: white;
-    text-decoration: none;
-    margin: 15px;
+color: white;
+text-decoration: none;
+margin: 15px;
+font-weight: bold;
 }
-
 nav a:hover {
-    color: yellow;
+color: #ffd166;
+text-decoration: underline;
 }
-
-/* Main */
+/* Main Content */
 main {
-    margin: 20px;
+max-width: 1000px;
+margin: auto;
+padding: 20px;
 }
-
 /* Sections */
-section {
-    background-color: white;
-    padding: 20px;
-    margin-bottom: 20px;
+section, article, aside {
+background-color: white;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 10px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
-
-/* Headings */
 h2 {
-    color: navy;
+color: #173b70;
+border-bottom: 2px solid #245493;
+padding-bottom: 8px;
 }
-
-/* Articles */
-article {
-    background-color: lightblue;
-    padding: 15px;
-    margin: 10px;
+h3 {
+color: #245493;
 }
-
-/* Aside */
-aside {
-    background-color: lightyellow;
-    padding: 20px;
-    margin-bottom: 20px;
-}
-
-/* Form */
+/* Form Styling */
 form {
-    background-color: white;
+max-width: 650px;
 }
-
 label {
-    display: inline-block;
-    margin: 8px 0;
+display: block;
+margin-top: 15px;
+font-weight: bold;
 }
-
-input[type="text"],
-input[type="email"],
-select,
-textarea {
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 10px;
-    box-sizing: border-box;
+input, select, textarea {
+width: 100%;
+padding: 12px;
+margin-top: 6px;
+border: 1px solid #888;
+border-radius: 5px;
+font-size: 15px;
 }
-
+/* Radio and Checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+width: auto;
+margin-right: 8px;
+}
+fieldset {
+border: 1px solid #aaa;
+border-radius: 5px;
+margin-top: 20px;
+padding: 15px;
+}
+legend {
+font-weight: bold;
+color: #173b70;
+}
+fieldset label {
+font-weight: normal;
+}
 /* Buttons */
 button {
-    background-color: navy;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    margin: 10px 5px;
-    cursor: pointer;
+background-color: #173b70;
+color: white;
+border: none;
+padding: 12px 22px;
+margin: 15px 8px 0 0;
+border-radius: 5px;
+cursor: pointer;
+font-size: 15px;
 }
-
 button:hover {
-    background-color: blue;
+background-color: #245493;
 }
-
-/* Keyboard Focus */
+/* Keyboard Accessibility */
 a:focus,
 input:focus,
 select:focus,
 textarea:focus,
 button:focus {
-    outline: 2px solid orange;
+outline: 3px solid #e28b00;
+outline-offset: 3px;
 }
-
 /* Footer */
 footer {
-    background-color: black;
-    color: white;
-    text-align: center;
-    padding: 15px;
+background-color: #173b70;
+color: white;
+text-align: center;
+padding: 20px;
+}
+/* Responsive Design */
+@media (max-width: 600px) {
+nav a {
+display: block;
+margin: 10px;
+}
+header h1 {
+font-size: 24px;
+}
+main {
+padding: 10px;
+}
+button {
+width: 100%;
+}
 }

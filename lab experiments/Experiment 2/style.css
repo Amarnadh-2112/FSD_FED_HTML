@@ -1,106 +1,175 @@
-/* Body */
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f6fa;
     margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    line-height: 1.6;
 }
 
 /* Header */
 header {
-    background-color: #2874a6;
+    background-color: #087f8c;
     color: white;
     text-align: center;
-    padding: 22px;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
 }
 
 /* Navigation */
 nav {
-    background-color: #154360;
-    padding: 15px;
+    background-color: #075b65;
     text-align: center;
+    padding: 15px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 12px;
+    margin: 15px;
+    font-weight: bold;
 }
 
 nav a:hover {
-    color: orange;
+    text-decoration: underline;
 }
 
-/* Main */
+/* Main Content */
 main {
-    margin: 20px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
 }
 
-/* Section */
-section {
+/* Sections */
+section, aside {
     background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #087f8c;
+}
+
+article {
+    background-color: #eaf6f7;
+    padding: 15px;
+    margin: 12px 0;
+    border-left: 4px solid #087f8c;
+    border-radius: 5px;
+}
+
+/* Form */
+form {
+    max-width: 650px;
+}
+
+fieldset {
+    border: 1px solid #aaa;
+    border-radius: 6px;
     padding: 20px;
     margin-bottom: 20px;
 }
 
-/* Heading */
-h2 {
-    color: #2874a6;
+legend {
+    color: #075b65;
+    font-weight: bold;
+    padding: 5px;
 }
 
-/* Article */
-article {
-    background-color: #eaf2f8;
-    padding: 15px;
-    margin: 12px;
-}
-
-/* Aside */
-aside {
-    background-color: #fcf3cf;
-    padding: 18px;
-    margin-bottom: 20px;
-}
-
-/* Form */
 label {
     display: block;
-    margin: 10px 0 5px;
+    margin-top: 12px;
+    font-weight: bold;
 }
 
 input, select, textarea {
     width: 100%;
-    padding: 10px;
-    margin-bottom: 10px;
-    box-sizing: border-box;
+    padding: 11px;
+    margin-top: 6px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
 }
 
 /* Buttons */
 button {
-    background-color: #2874a6;
+    background-color: #087f8c;
     color: white;
-    padding: 10px 18px;
     border: none;
-    margin: 5px;
+    padding: 12px 22px;
+    margin: 10px 5px 0 0;
+    border-radius: 5px;
+    font-size: 15px;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #154360;
+    background-color: #075b65;
 }
 
-/* Keyboard Focus */
-a:focus,
-input:focus,
-select:focus,
-textarea:focus,
-button:focus {
-    outline: 2px solid orange;
+/* Keyboard Accessibility */
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid #e18b00;
+    outline-offset: 3px;
+}
+
+/* Contact */
+address {
+    font-style: normal;
 }
 
 /* Footer */
 footer {
-    background-color: #154360;
+    background-color: #075b65;
     color: white;
     text-align: center;
-    padding: 15px;
+    padding: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    section, aside {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+        margin: 8px 0;
+    }
 }

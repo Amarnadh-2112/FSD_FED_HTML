@@ -5,7 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Health Care Appointment</title>
+    <meta name="description"
+          content="Hospital website for services, doctors and patient appointments">
+
+    <title>City Care Hospital</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -14,157 +17,211 @@
 
     <!-- Header -->
     <header>
-        <h1>Health Care Hospital</h1>
-        <p>We Care For Your Health</p>
+        <h1>City Care Hospital</h1>
+        <p>Your Health, Our Priority</p>
     </header>
 
     <!-- Navigation -->
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="#home">Home</a>
-        <a href="#services">Our Services</a>
-        <a href="#doctors">Our Doctors</a>
-        <a href="#booking">Book Now</a>
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#appointment">Appointment</a>
+        <a href="#contact">Contact</a>
     </nav>
 
+    <!-- Main Content -->
     <main>
 
-        <!-- Home -->
+        <!-- Home Section -->
         <section id="home">
-            <h2>Welcome to Health Care Hospital</h2>
-
+            <h2>Welcome to City Care Hospital</h2>
             <p>
-                Our hospital provides the best medical services
-                with experienced doctors and modern equipment.
-                Your health and safety are our first priority.
+                We provide quality healthcare services with
+                experienced doctors and modern medical facilities.
             </p>
         </section>
 
-        <!-- Services -->
+        <!-- Services Section -->
         <section id="services">
-
-            <h2>Medical Services</h2>
+            <h2>Our Hospital Services</h2>
 
             <article>
-                <h3>Eye Care</h3>
-                <p>Complete eye checkups and treatments.</p>
+                <h3>Emergency Care</h3>
+                <p>24/7 emergency medical support for patients.</p>
             </article>
 
             <article>
-                <h3>Orthopedics</h3>
-                <p>Treatment for bones and joint problems.</p>
+                <h3>Cardiology</h3>
+                <p>Advanced heart care and treatment services.</p>
             </article>
 
             <article>
-                <h3>General Checkup</h3>
-                <p>Regular health checkups and consultations.</p>
+                <h3>Laboratory</h3>
+                <p>Modern diagnostic and laboratory facilities.</p>
             </article>
 
+            <article>
+                <h3>Pharmacy</h3>
+                <p>Medicines and healthcare products available.</p>
+            </article>
         </section>
 
-        <!-- Doctors -->
+        <!-- Doctors Section -->
         <section id="doctors">
-
-            <h2>Available Doctors</h2>
+            <h2>Our Doctors</h2>
 
             <article>
-                <h3>Dr. Arun Kumar</h3>
-                <p>Eye Specialist</p>
+                <h3>Dr. Ravi Kumar</h3>
+                <p>Cardiologist</p>
+                <p>Experience: 10 Years</p>
             </article>
 
             <article>
-                <h3>Dr. Sneha</h3>
-                <p>Orthopedic Specialist</p>
-            </article>
-
-            <article>
-                <h3>Dr. Kiran</h3>
+                <h3>Dr. Priya Sharma</h3>
                 <p>General Physician</p>
+                <p>Experience: 8 Years</p>
             </article>
 
+            <article>
+                <h3>Dr. Arun Reddy</h3>
+                <p>Neurologist</p>
+                <p>Experience: 12 Years</p>
+            </article>
         </section>
 
-        <!-- Aside -->
+        <!-- Additional Information -->
         <aside>
-            <h3>Important Notice</h3>
-            <p>
-                Patients can book appointments online.
-                Please arrive 10 minutes before your appointment.
-            </p>
+            <h2>Important Information</h2>
+            <p>Hospital emergency services are available 24 hours.</p>
+            <p>Please carry your previous medical reports during visits.</p>
         </aside>
 
         <!-- Appointment Form -->
-        <section id="booking">
+        <section id="appointment">
 
-            <h2>Book Your Appointment</h2>
+            <h2>Book a Patient Appointment</h2>
 
             <form action="#" method="post">
 
-                <label for="name">Patient Name:</label>
-                <input type="text" id="name" name="name"
-                    placeholder="Enter your full name" required>
+                <fieldset>
+                    <legend>Patient Details</legend>
 
-                <label for="age">Patient Age:</label>
-                <input type="number" id="age" name="age"
-                    min="1" max="120" required>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name"
+                           autocomplete="name"
+                           required>
 
-                <label for="email">Email Address:</label>
-                <input type="email" id="email" name="email"
-                    placeholder="Enter email" required>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email"
+                           autocomplete="email"
+                           required>
 
-                <label for="phone">Mobile Number:</label>
-                <input type="tel" id="phone" name="phone"
-                    pattern="[0-9]{10}"
-                    placeholder="Enter 10 digit number" required>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="10-digit phone number"
+                           pattern="[0-9]{10}"
+                           autocomplete="tel"
+                           maxlength="10"
+                           required>
 
-                <label for="gender">Gender:</label>
-                <select id="gender" name="gender" required>
-                    <option value="">Choose Gender</option>
-                    <option>Male</option>
-                    <option>Female</option>
-                    <option>Other</option>
-                </select>
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age"
+                           min="1" max="120" required>
 
-                <label for="department">Department:</label>
-                <select id="department" name="department" required>
-                    <option value="">Choose Department</option>
-                    <option>Eye Care</option>
-                    <option>Orthopedics</option>
-                    <option>General Checkup</option>
-                </select>
+                </fieldset>
 
-                <label for="doctor">Choose Doctor:</label>
-                <select id="doctor" name="doctor" required>
-                    <option value="">Select Doctor</option>
-                    <option>Dr. Arun Kumar</option>
-                    <option>Dr. Sneha</option>
-                    <option>Dr. Kiran</option>
-                </select>
+                <fieldset>
+                    <legend>Appointment Details</legend>
 
-                <label for="date">Appointment Date:</label>
-                <input type="date" id="date" name="date" required>
+                    <label for="department">Select Department:</label>
+                    <select id="department" name="department" required>
+                        <option value="">Choose Department</option>
+                        <option value="cardiology">Cardiology</option>
+                        <option value="neurology">Neurology</option>
+                        <option value="general">General Medicine</option>
+                        <option value="orthopedic">Orthopedics</option>
+                    </select>
 
-                <label for="time">Appointment Time:</label>
-                <input type="time" id="time" name="time" required>
+                    <label for="doctor">Select Doctor:</label>
+                    <select id="doctor" name="doctor" required>
+                        <option value="">Choose Doctor</option>
+                        <option value="ravi">Dr. Ravi Kumar</option>
+                        <option value="priya">Dr. Priya Sharma</option>
+                        <option value="arun">Dr. Arun Reddy</option>
+                    </select>
 
-                <label for="problem">Health Problem:</label>
-                <textarea id="problem" name="problem"
-                    rows="4" placeholder="Describe your problem"></textarea>
+                    <label for="date">Appointment Date:</label>
+                    <input type="date" id="date" name="date"
+                           required>
 
-                <br><br>
+                    <label for="time">Preferred Time:</label>
+                    <input type="time" id="time" name="time"
+                           required>
 
-                <button type="submit">Book Now</button>
-                <button type="reset">Reset</button>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Gender</legend>
+
+                    <label>
+                        <input type="radio" name="gender"
+                               value="male" required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"
+                               value="female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"
+                               value="other">
+                        Other
+                    </label>
+                </fieldset>
+
+                <label for="message">Describe Your Health Problem:</label>
+                <textarea id="message" name="message"
+                          rows="4"
+                          placeholder="Enter your symptoms or reason for appointment"></textarea>
+
+                <label>
+                    <input type="checkbox" name="consent"
+                           value="yes" required>
+                    I agree to the hospital appointment terms.
+                </label>
+
+                <button type="submit">Book Appointment</button>
+                <button type="reset">Clear Form</button>
 
             </form>
 
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <address>
+                City Care Hospital<br>
+                Hyderabad, Telangana<br>
+                Phone: +91 9876543210<br>
+                Email:
+                <a href="mailto:info@citycarehospital.com">
+                    info@citycarehospital.com
+                </a>
+            </address>
         </section>
 
     </main>
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 Health Care Hospital</p>
-        <p>Email: healthcare@gmail.com</p>
+        <p>&copy; 2026 City Care Hospital. All Rights Reserved.</p>
     </footer>
 
 </body>
