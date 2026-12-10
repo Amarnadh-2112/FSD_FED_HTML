@@ -1,0 +1,23 @@
+body{
+    background-color: rebeccapurple;
+    font-family: Arial;
+    text-align: center;
+}
+/* Styling of heading*/
+h1{
+    color: antiquewhite;
+    font-size: 20px;
+}
+/* Styling of paragraph*/
+p{
+    color: aqua;
+    font-size: 20px;
+}
+h2{
+    color: bisque;
+}
+button{
+    background-color: darkmagenta;
+    color: white;
+    border: 2cm;
+}

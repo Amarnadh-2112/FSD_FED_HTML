@@ -1,0 +1,71 @@
+/* group of webpage */
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+header{
+    background-color: aqua;
+    text-align: center;
+    padding: 30px;
+    text-decoration: solid;
+}
+header h1{
+    margin: 0;
+    font-size: 30px;
+}
+nav{
+    margin: 0;
+    background-color: blueviolet;
+    text-align: center;
+    padding: 12px;
+
+
+}
+nav a{
+    margin: 10px;
+    background-color: cadetblue;
+    text-decoration: underline;
+    font-size: 20px;
+
+}
+main{
+    padding: 15px;
+}
+section{
+    background-color: rgb(28, 206, 31) ;
+    padding: 15px;
+    margin-bottom: 5px;
+}
+article{
+    background-color: lightyellow;
+    padding: 15px;
+    margin-bottom: 5px;
+
+}
+aside{
+    background-color: rgb(34, 117, 42);
+    padding: 15px;
+    margin-bottom: 5px;
+}
+h2{
+    font-size: 18px;
+    margin-top: 0;
+}
+p{
+    font-size: 12px;
+}
+footer{
+    background-color: rgb(0, 174, 255);
+    text-align: center;
+    padding: 10px;
+}
+footer p{
+    background-color: aquamarine;
+    color: rgb(250, 0, 0);
+    margin: 10px;
+    padding: 10px;
+
+}
+

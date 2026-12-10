@@ -1,0 +1,175 @@
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #087f8c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Navigation */
+nav {
+    background-color: #075b65;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Sections */
+section, aside {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #087f8c;
+}
+
+article {
+    background-color: #eaf6f7;
+    padding: 15px;
+    margin: 12px 0;
+    border-left: 4px solid #087f8c;
+    border-radius: 5px;
+}
+
+/* Form */
+form {
+    max-width: 650px;
+}
+
+fieldset {
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #075b65;
+    font-weight: bold;
+    padding: 5px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+/* Buttons */
+button {
+    background-color: #087f8c;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 10px 5px 0 0;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #075b65;
+}
+
+/* Keyboard Accessibility */
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid #e18b00;
+    outline-offset: 3px;
+}
+
+/* Contact */
+address {
+    font-style: normal;
+}
+
+/* Footer */
+footer {
+    background-color: #075b65;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    section, aside {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}

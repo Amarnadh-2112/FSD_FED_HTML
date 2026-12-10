@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array of Objects</title>
+</head>
+<body>
+    
+    <h2>Student Information </h2>
+    
+    <h3>1. All Students</h3>
+    <p id="all"></p>
+
+    <h3>2. Students scored above 75</h3>
+    <p id="filtered"></p> 
+    
+    <h3>3. Students Name</h3>
+    <p id="mapped"></p>
+
+    <h3>4.Total Marks</h3>
+    <p id="total"></p>
+
+    <h3>5. Average Marks</h3>
+    <p id="average"></p>
+<script>
+    let students = [
+        {id: 1, name: "John", marks: 80},
+        {id: 2, name: "Jane", marks: 90},       
+        {id: 3, name: "Jack", marks: 70},
+        {id: 4, name: "Jill", marks: 85}
+    ];
+
+    document.getElementById("all").innerHTML = students.map(s => s.name + " - " + s.marks).join("<br>");
+
+    let filteredStudents = students.filter(s => s.marks > 75);
+    document.getElementById("filtered").innerHTML = filteredStudents.map(s => s.name).join("<br>");
+
+    let names = students.map(s => s.name);
+
+    document.getElementById("mapped").innerHTML = names.join("<br>");
+
+    let totalMarks = students.reduce((total, s) => total + s.marks, 0);
+    document.getElementById("total").innerHTML = totalMarks;
+
+    let averageMarks = totalMarks / students.length;
+    document.getElementById("average").innerHTML = averageMarks;
+
+</script>
+
+
+</body>
+</html>
